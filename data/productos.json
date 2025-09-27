@@ -1,0 +1,19 @@
+[
+    { "id": "pasta-lisa-blanca-10", "nombre": "Pasta Lisa Blanca (bolsa 10 kg)", "tipo": "pasta",
+      "precios": { "unidad": 14000, "pack10": 13500, "pack20": 12500 } },
+    { "id": "pasta-blanca-con-chamote", "nombre": "Pasta Blanca con Chamote (bolsa 5 kg)", "tipo": "pasta",
+      "precios": { "unidad": 11000, "pack10": 10000, "pack20": 9500 } },
+    { "id": "pasta-roja", "nombre": "Pasta Roja (bolsa 5 kg)", "tipo": "pasta",
+      "precios": { "unidad": 11000, "pack10": 10000, "pack20": 9500 } },
+    { "id": "pasta-fuego-directo", "nombre": "Pasta Fuego Directo (bolsa 5 kg)", "tipo": "pasta",
+      "precios": { "unidad": 11000, "pack10": 10000, "pack20": 9500 } },
+    { "id": "pasta-raku", "nombre": "Pasta Raku (bolsa 5 kg)", "tipo": "pasta",
+      "precios": { "unidad": 12000, "pack10": 11000, "pack20": 10000 } },
+    { "id": "barbotina-9", "nombre": "Barbotina (bidón 9 kg)", "tipo": "barbotina",
+      "precios": { "unidad": 12000, "pack10": 10000, "pack20": 10000 } },
+    { "id": "barbotina-canje-9", "nombre": "Barbotina Canje (bidón 9 kg)", "tipo": "barbotina",
+      "precios": { "unidad": 9500, "pack10": 8500, "pack20": 8500 } },
+    { "id": "barbotina-gres-9", "nombre": "Barbotina Gres Tostado Oscuro (bidón 9 kg)", "tipo": "barbotina",
+      "precios": { "unidad": 13500, "pack10": 12000, "pack20": 12000 } }
+  ]
+  

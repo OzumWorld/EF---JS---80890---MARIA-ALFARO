@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulador de Compra — Arcillas Argentinas</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/simulador.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+  <header class="hero">
+    <div class="hero__top">
+      <span class="badge">Distribuidores de Arcillas Chilavert</span>
+      <div class="logo">ARCILLAS<br><strong>ARGENTINAS</strong></div>
+    </div>
+    <div class="hero__copy">
+      <h1>Arcillas Argentinas</h1>
+      <p class="lead">Las mejores pastas y barbotinas para crear lo que deseas.</p>
+      <a href="#simulador" class="btn btn--light">Mas informacion</a>
+    </div>
+  </header>
+
+    <main class="wrapper" id="simulador">
+    <section class="card">
+      <h2>Simulador de compra</h2>
+      <p>Elegí un producto, indicá cantidad y añadilo al carrito. Los precios cambian por escala:
+        <strong>1–9</strong> (unidad), <strong>10–19</strong> (pack ×10) y <strong>20+</strong> (pack ×20).
+      </p>
+  
+      <form id="form-registro">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required />
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" required />
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" required />
+        <button type="submit">Registrarse</button>
+      </form>
+  
+      <form id="form-producto" autocomplete="off" class="grid">
+        <label class="field">
+          <span>Producto</span>
+          <select id="producto" required></select>
+        </label>
+  
+        <label class="field">
+          <span>Cantidad</span>
+          <input id="cantidad" type="number" min="1" step="1" required placeholder="Ej: 10" />
+        </label>
+  
+        <label class="field">
+          <span>Nota</span>
+          <input id="nota" type="text" placeholder="Ej: “sin apuro”" />
+        </label>
+  
+        <label class="field">
+          <span>Punto de retiro</span>
+          <select id="retiro" required></select>
+        </label>
+  
+        <div class="hint" id="retiro-info"></div>
+  
+        <div class="actions">
+          <button class="btn" type="submit">Agregar al carrito</button>
+          <button class="btn btn--ghost" type="button" id="btn-vaciar">Vaciar carrito</button>
+          <button class="btn btn--ghost" type="button" id="btn-restaurar">Restaurar guardado</button>
+        </div>
+  
+        <p id="msg" role="status" class="msg" aria-live="polite"></p>
+      </form>
+    </section>
+  
+    <section class="card">
+      <h3>Carrito</h3>
+      <div class="table-wrap">
+        <table class="table" id="tabla-carrito" aria-describedby="resumen">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th class="num">Cant.</th>
+              <th>Escala aplicada</th>
+              <th class="num">Precio unit.</th>
+              <th class="num">Subtotal</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="carrito-body">
+        
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4" class="num"><strong>Total</strong></td>
+              <td class="num" id="total">$0</td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+  
+      <div class="actions" style="margin-top:.8rem">
+        <button class="btn" id="btn-confirmar" type="button">Confirmar compra</button>
+      </div>
+  
+      <section class="card" style="margin-top:1rem">
+        <h3>Puntos de retiro</h3>
+        <div class="retiros-grid" id="retiros-grid"></div>
+      </section>
+  
+      <div id="resumen" class="hint">
+        <p>El carrito se guarda automáticamente en el almacenamiento local del navegador.</p>
+        <p>Si querés conservarlo para más tarde, podés usar el botón "Restaurar guardado".</p>
+        <p>Para borrar todo, usá el botón "Vaciar carrito".</p>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="footer">
+    <small>© Arcillas Argentinas — Simulador</small>
+  </footer>
+  
+  <script src="js/simulador.js" defer></script>  
+</body>
+</html>
